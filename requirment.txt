@@ -1,0 +1,8 @@
+opencv-python>=4.10.0
+numpy>=1.26.0
+mediapipe>=0.10.21
+ultralytics>=8.3.0
+rapidocr-onnxruntime>=1.4.4
+PyMuPDF>=1.26.0
+google-genai>=1.30.0
+ollama>=0.5.1
